@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+    <div class="conatiner">
+        <div class="heading">
+            <h1>Event Registration</h1>
+            <p>Be a part of the celebration</p>
+        </div>
+        <form action="" id="registrationform">
+            <div class="frm">
+                <label for="name">Full Name</label>
+                <input type="text" placeholder="Enter your name " id="name" required>
+            </div>
+            <div class="frm">
+                <label for="email" class="email">College Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="frm">
+                <label for="phone">Phone Number</label>
+                <input type="tel" placeholder="Enter your 10 digit Number" required>
+            </div>
+            <div class="frm">
+                <label for="colname">College Name</label>
+                <input type="text" placeholder="Enter college name" required>
+            </div>
+            <div class="frm">
+                <label for="studentid">Student ID</label>
+                <input type="text" name="" id="studentid" placeholder="Enter your roll number" required>
+            </div>
+            <div class="frm">
+                <select name="year" id="year" required>
+                    <option value=""> Select Your Year</option>
+
+                    <option value="1st Year">1st Year</option>
+                    <option value="2nd Year">2nd Year</option>
+                    <option value="3rd Year">3rd Year</option>
+                    <option value="4th Year">4th Year</option>
+
+                </select>
+            </div>
+            <div class="frm">
+                <label for="event">Select Event</label>
+                <select name="" id="event" required>
+                    <option value=""> Choose an event</option>
+                    <option value="Hackathon">Hackathon</option>
+                    <option value="Dance Battle">Dance Battle</option>
+                    <option value="Battle of Bands">Battle of Bands</option>
+                    <option value="Photography">Photography</option>
+                    <option value="Gaming Arena">Gaming Arena</option>
+                    <option value="Art Competition">Art Competition</option>
+
+                </select>
+            </div>
+
+            <label for="frm"> How can we help you?</label>
+            <textarea name="text" id="message" cols="30" rows="10"></textarea>
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+
+
+
+</body>
+<script src="reg.js"></script>
+
+
+</html>
